@@ -30,4 +30,4 @@ Ready to start trading? Get the latest version of the terminal tailored for your
 👉 **[Download from Releases](../../releases)**
 
 Simply download the installer or portable version from the releases page, activate your terminal using the free trial key provided above, and start scanning the multi-chain market instantly.
-                     
+                      
